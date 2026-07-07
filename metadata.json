@@ -1,0 +1,6 @@
+{
+  "name": "Spanish-Armenian Language Learning",
+  "description": "An interactive Spanish learning application with Armenian translations, sentence-by-sentence reading, dialogues, flashcards, and practice quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
